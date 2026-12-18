@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import { ArrowUpRight, ArrowRight, Menu, X, MapPin, Phone, Wifi, Waves, Utensils, Wind, ShieldCheck, Wine, Presentation, CarFront, Dumbbell, ConciergeBell, ChevronDown, Star, Clock3 } from 'lucide-react';
 
 const bookingText = encodeURIComponent("Hello FOUYE Hotel, I would like to make a room reservation. Please share your available rooms and rates.");
-const whatsapp = \`https://wa.me/?text=\${bookingText}\`;
+const whatsapp = "https://api.whatsapp.com/send?text=" + bookingText;
 const facilities = [
   { icon: Waves, title: 'Swimming pool', text: 'Take a refreshing pause in a calm, beautifully kept setting.' },
   { icon: Utensils, title: 'Restaurant', text: 'Enjoy satisfying dining and a welcoming atmosphere.' },
