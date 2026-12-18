@@ -1,44 +1,26 @@
-# Aether ✨ Premium Smart-Home Website
+# FOUYE Hotel — Luxury Hotel Website
 
-A fast, responsive marketing website for **Aether**, a premium smart-home integrator concept, designed and built by **Eniola** (freelance web designer & software engineer).
+A premium, responsive hotel marketing website for FOUYE Hotel in Oye-Ekiti, Ekiti State, Nigeria.
 
-## Highlights
+## Experience
+- Editorial luxury-hospitality visual direction with warm neutrals, olive and champagne accents.
+- Responsive desktop and mobile navigation.
+- Hotel introduction, room enquiry showcase, facilities, location, FAQs and booking call-to-actions.
+- WhatsApp-based enquiry flow (configure the hotel's WhatsApp number before launch).
+- SEO metadata and accessible interactive FAQ.
 
-- 🏠 Animated 3D architectural hero (React Three Fiber) with a scroll-aware camera
-- 🛋️ Room explorer and a scene simulator with a "Movie Night" consultation CTA
-- 📱 Fully responsive. Phones and devices without WebGL get a lightweight animated CSS scene instead
-- 🧩 Project showcase, package cards, FAQ accordion and a consultation form UI
-- ♿ Respects reduced-motion settings
-
-## Tech stack
-
-Next.js 14 (App Router) · React 18 · TypeScript · Tailwind CSS · Three.js / React Three Fiber · Framer Motion · Netlify
+## Stack
+Next.js 14 · React 18 · TypeScript · Tailwind CSS · Framer Motion · Lucide React
 
 ## Run locally
-
 ```bash
 npm install
-npm run dev      # http://localhost:3000
-npm run build    # production build
-npm start        # serve the build
+npm run dev
+npm run build
 ```
 
-Requires Node.js 18.17+.
-
-## Deploy
-
-The repo includes a `netlify.toml`. Import it into Netlify (or run `npx netlify deploy --prod --build`) and it deploys automatically.
-
-## Project structure
-
-- `app/page.tsx`: the full single-page experience
-- `app/globals.css`: design tokens and responsive styles
-- `components/HomeScene.tsx`: the procedural 3D scene
-- `app/layout.tsx`: metadata and root layout
-
-> Aether is a concept brand. Business details, testimonials and the contact form are sample content.
-
-## Author
-
-**Eniola**: Freelance Web Designer & Software Engineer, Denmark
-GitHub: [@dadaeniola510-dotcom](https://github.com/dadaeniola510-dotcom)
+## Before publishing
+- Set the official hotel WhatsApp number in `app/page.tsx` and use a direct `https://wa.me/234...` URL.
+- Replace illustrative stock photography with approved FOUYE Hotel photographs.
+- Confirm actual room categories, rates, address/map pin, contact details and any policies with the hotel.
+- Test WhatsApp booking links on Android, iOS and desktop.
