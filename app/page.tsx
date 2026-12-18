@@ -18,9 +18,9 @@ const facilities = [
   { icon: ConciergeBell, title: 'Room service', text: 'Thoughtful convenience, right at your door.' },
 ];
 const rooms = [
-  { name: 'Deluxe Room', detail: 'A refined retreat for a restful stay.', image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85', tag: 'A comfortable escape' },
-  { name: 'Executive Suite', detail: 'More room to settle in, work and unwind.', image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=85', tag: 'Space to make your own' },
-  { name: 'Premium Stay', detail: 'An elevated experience for a special visit.', image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85', tag: 'A little more luxury' },
+  { name: 'A restful stay', detail: 'A welcoming space to relax and recharge.', image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85', tag: 'A comfortable escape' },
+  { name: 'Space to unwind', detail: 'Comfort and convenience for your time away.', image: 'https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=85', tag: 'Space to make your own' },
+  { name: 'A welcoming retreat', detail: 'A relaxed setting for your visit to Oye-Ekiti.', image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=85', tag: 'A little more luxury' },
 ];
 const faqs = [
   ['How can I book a room?', 'Reservations are handled through WhatsApp. Send us your preferred dates and number of guests, and our team can assist with availability and rates.'],
@@ -65,7 +65,7 @@ export default function Page() {
         <div className="container intro-photo"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=90" alt="Elegant luxury hotel pool and resort setting"/><div className="photo-caption"><span>FOUYE HOTEL</span><span>YOUR TIME, WELL SPENT</span></div></div>
       </section>
       <section className="rooms section" id="stay">
-        <div className="container"><div className="section-heading"><div><div className="eyebrow">THE ART OF REST</div><h2 className="display-title">Make yourself<br/><emcomfortable>comfortable.</em></h2></div><p>Find the space that suits your visit. Get in touch for room details, current rates and availability.</p></div>
+        <div className="container"><div className="section-heading"><div><div className="eyebrow">THE ART OF REST</div><h2 className="display-title">Make yourself<br/><em>comfortable.</em></h2></div><p>Explore the feeling of a FOUYE stay. Contact the hotel for actual room categories, current rates and availability.</p></div>
           <div className="room-grid">{rooms.map((room,i)=><article className="room-card" key={room.name}><div className="room-image"><img src={room.image} alt={room.name}/><span>0{i+1}</span></div><div className="room-info"><small>{room.tag}</small><h3>{room.name}</h3><p>{room.detail}</p><a href={whatsapp} target="_blank" rel="noreferrer">Enquire about this room <ArrowUpRight size={15}/></a></div></article>)}</div>
         </div>
       </section>
